@@ -1,4 +1,4 @@
-# Fidness - Avance 2
+# Fidness - Entrega Final
 Aplicación de escritorio en Java para consultar ejercicios del gimnasio Fidness.
 ## Cómo ejecutar
 1.	Abrir el archivo de base de datos en mysql y cargar la tabla.
